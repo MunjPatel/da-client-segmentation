@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://da-client-segmentation.streamlit.app/](https://da-client-segmentation.streamlit.app/)
 Committed artifacts under `outputs/` (when present) power the demo dashboard.
