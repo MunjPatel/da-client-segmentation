@@ -1,0 +1,37 @@
+{
+  "High Net Worth": [
+    "Assign dedicated relationship manager with quarterly in-person reviews.",
+    "Propose alternatives allocation (private credit, real assets) up to 20%.",
+    "Run estate-planning and trust services cross-sell at year 7+ tenure.",
+    "Provide bespoke performance attribution reports monthly.",
+    "Conduct annual fee-sensitivity analysis to pre-empt competitive risk."
+  ],
+  "Mass Affluent": [
+    "Introduce tax-loss harvesting proposals at mid-year review.",
+    "Cross-sell fixed-income laddering for interest-rate resilience.",
+    "Schedule bi-annual advisor meetings to deepen relationships.",
+    "Offer personalized goal-planning tools (retirement runway, college).",
+    "Monitor trailing 12-month AUM growth; flag declines >10% for outreach."
+  ],
+  "Digital Self-Directed": [
+    "Provide advanced trading dashboards and portfolio analytics in-app.",
+    "Surface AI-driven market insights and ETF screeners proactively.",
+    "Respect low-touch preference; advisor outreach only on lifecycle events.",
+    "Promote cash-sweep and smart dividend reinvestment automations.",
+    "A/B test push-notification strategies to sustain engagement spikes."
+  ],
+  "At-Risk": [
+    "Trigger 30-day re-engagement campaign: personalised email + push.",
+    "Offer complimentary portfolio health-check call within 2 weeks.",
+    "Flag to advisor for outbound contact before next quarter-end.",
+    "Present competitive fee comparison to rebut cost concerns pre-emptively.",
+    "Escalate to senior advisor if no engagement after two outreach attempts."
+  ],
+  "Mass Market": [
+    "Automate low-cost rebalancing nudges via mobile to reduce cash drag.",
+    "Deploy robo-advisory onboarding for equity allocation education.",
+    "Target quarterly digital check-ins to prevent silent attrition.",
+    "Promote low-expense index funds as first-step equity exposure.",
+    "Flag for advisor review if cash% exceeds 30% for >90 days."
+  ]
+}

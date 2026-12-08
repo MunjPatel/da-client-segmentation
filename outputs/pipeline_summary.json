@@ -1,0 +1,49 @@
+{
+  "n_clients": 5000,
+  "n_segments": 5,
+  "best_cluster_method": "kmeans",
+  "kmeans_silhouette": 0.30863784203331945,
+  "gmm_silhouette": 0.2548186220031146,
+  "gmm_bic": -26825.31002572765,
+  "high_value_auc": 0.9996641400403776,
+  "attrition_auc": 0.7028474620812432,
+  "top_hv_driver": "log_aum",
+  "top_attrition_driver": "cash_pct",
+  "segments": [
+    {
+      "cluster": 3,
+      "segment_label": "High Net Worth",
+      "n_clients": 735,
+      "aum_median": 1234934.0,
+      "attrition_risk_mean": 0.061224489795918366
+    },
+    {
+      "cluster": 0,
+      "segment_label": "Mass Affluent",
+      "n_clients": 1512,
+      "aum_median": 249330.5,
+      "attrition_risk_mean": 0.12698412698412698
+    },
+    {
+      "cluster": 2,
+      "segment_label": "Digital Self-Directed",
+      "n_clients": 742,
+      "aum_median": 177369.5,
+      "attrition_risk_mean": 0.09164420485175202
+    },
+    {
+      "cluster": 4,
+      "segment_label": "At-Risk",
+      "n_clients": 999,
+      "aum_median": 52461.0,
+      "attrition_risk_mean": 0.32732732732732733
+    },
+    {
+      "cluster": 1,
+      "segment_label": "Mass Market",
+      "n_clients": 1012,
+      "aum_median": 49555.5,
+      "attrition_risk_mean": 0.31225296442687744
+    }
+  ]
+}

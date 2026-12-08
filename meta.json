@@ -1,0 +1,61 @@
+{
+  "project_id": "03_da_client_segmentation",
+  "title": "Client Segmentation & Drivers Analysis",
+  "subtitle": "Vanguard Distribution-Style Analytics",
+  "category": "data-analyst",
+  "tags": [
+    "clustering",
+    "kmeans",
+    "gaussian-mixture",
+    "random-forest",
+    "lightgbm",
+    "feature-importance",
+    "attrition",
+    "segmentation",
+    "wealth-management",
+    "distribution-analytics",
+    "streamlit"
+  ],
+  "n_segments": 5,
+  "n_clients_synthetic": 5000,
+  "feature_cols": [
+    "log_aum",
+    "tenure_years",
+    "cash_pct",
+    "equity_pct",
+    "fi_pct",
+    "alt_pct",
+    "digital_logins_monthly",
+    "app_sessions_monthly",
+    "advisor_calls_annual",
+    "advisor_meetings_annual",
+    "digital_engagement_score"
+  ],
+  "segments": [
+    "Mass Market",
+    "Mass Affluent",
+    "High Net Worth",
+    "Digital Self-Directed",
+    "At-Risk"
+  ],
+  "cluster_methods": ["KMeans", "GaussianMixture"],
+  "driver_targets": ["high_value", "attrition_risk"],
+  "driver_models": ["RandomForest", "LightGBM"],
+  "outputs": [
+    "data/client_panel.parquet",
+    "data/client_panel_segmented.parquet",
+    "outputs/k_selection.csv",
+    "outputs/feature_importance.csv",
+    "outputs/segment_profiles.csv",
+    "outputs/playbooks.json",
+    "outputs/pipeline_summary.json"
+  ],
+  "entrypoints": {
+    "pipeline": "scripts/run_pipeline.py",
+    "dashboard": "app/dashboard.py",
+    "tests": "tests/test_segmentation.py"
+  },
+  "python_venv": "projects/.venv",
+  "created": "2026-12-05",
+  "version": "1.0.0"
+}
